@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-path-sanitizer"
+version = "1.0.0"
+description = "A ComfyUI custom node that sanitizes strings for use as filesystem paths"
+license = { text = "MIT" }
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.urls]
+Repository = "https://github.com/yourusername/comfyui_path_sanitizer"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "Path Sanitizer"
+Icon = ""
