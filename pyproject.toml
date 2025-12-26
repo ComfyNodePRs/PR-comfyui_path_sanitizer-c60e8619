@@ -7,7 +7,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 
 [project.urls]
-Repository = "https://github.com/yourusername/comfyui_path_sanitizer"
+Repository = "https://github.com/logicalor/comfyui_path_sanitizer"
 
 [tool.comfy]
 PublisherId = ""
